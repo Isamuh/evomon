@@ -19,7 +19,7 @@ Projeto Python para automação de gameplay em um jogo de Pokémon, incluindo de
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/Evomon.git
+git clone https://github.com/isamuh/Evomon.git
 cd Evomon
 ```
 
@@ -114,4 +114,4 @@ Este projeto é para uso pessoal em máquinas próprias. Respeite os termos de s
 
 ---
 
-**Desenvolvido com ❤️**
+**Desenvolvido com ❤️ ódio ❤️**

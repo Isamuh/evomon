@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.8"
 license = {text = "MIT"}
 authors = [
-    {name = "Seu Nome", email = "seu.email@example.com"}
+    {name = "isamuh", email = "isamuokb@hotmail.com"}
 ]
 keywords = ["pokemon", "automation", "gameplay", "game-bot"]
 classifiers = [
@@ -35,10 +35,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/seu-usuario/Evomon"
-Documentation = "https://github.com/seu-usuario/Evomon#readme"
-Repository = "https://github.com/seu-usuario/Evomon.git"
-Issues = "https://github.com/seu-usuario/Evomon/issues"
+Homepage = "https://github.com/isamuh/Evomon"
+Documentation = "https://github.com/isamuh/Evomon#readme"
+Repository = "https://github.com/isamuh/Evomon.git"
+Issues = "https://github.com/isamuh/Evomon/issues"
 
 [tool.setuptools]
 packages = ["evomon"]
