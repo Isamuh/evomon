@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evomon"
+version = "0.1.0"
+description = "Automação de gameplay para Pokémon Evolution com detecção inteligente de batalhas"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Seu Nome", email = "seu.email@example.com"}
+]
+keywords = ["pokemon", "automation", "gameplay", "game-bot"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Games/Entertainment",
+]
+
+dependencies = [
+    "opencv-python>=4.8.1",
+    "numpy>=1.24.3",
+    "pydirectinput>=1.0.4",
+    "mss>=9.0.1",
+    "keyboard>=0.13.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/seu-usuario/Evomon"
+Documentation = "https://github.com/seu-usuario/Evomon#readme"
+Repository = "https://github.com/seu-usuario/Evomon.git"
+Issues = "https://github.com/seu-usuario/Evomon/issues"
+
+[tool.setuptools]
+packages = ["evomon"]
+
+[tool.python.cli-scripts]
+evomon = "evomon.perseguicao:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
+
+[tool.black]
+line-length = 120
+target-version = ['py38', 'py39', 'py310', 'py311']
+
+[tool.isort]
+profile = "black"
+line_length = 120
+skip_gitignore = true
+
+[tool.flake8]
+max-line-length = 120
+extend-ignore = ["E203", "W503"]
+exclude = [".git", "__pycache__", "build", "dist", "*.egg-info"]
+
+[tool.mypy]
+python_version = "3.8"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
